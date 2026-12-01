@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Apps/">
+    <Project Path="winsecret/winsecret.fsproj" Id="a31cec7d-a8a2-4e71-b0fc-b39eab1bd438" />
+  </Folder>
+  <Folder Name="/Libraries/">
+    <Project Path="TteLcl.DpapiKit/TteLcl.DpapiKit.csproj" Id="bfa36e0d-28dc-412d-8551-ab039533c45f" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+</Solution>
